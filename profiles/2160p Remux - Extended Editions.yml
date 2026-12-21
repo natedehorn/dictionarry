@@ -19,8 +19,8 @@ tags:
 - Extended Editions
 upgradesAllowed: true
 minCustomFormatScore: 20000
-upgradeUntilScore: 888888
-minScoreIncrement: 1
+upgradeUntilScore: 1000000
+minScoreIncrement: 10000
 custom_formats:
 - name: Extended Edition
   score: 550000

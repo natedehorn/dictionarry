@@ -19,8 +19,8 @@ tags:
 - x265
 upgradesAllowed: true
 minCustomFormatScore: 20000
-upgradeUntilScore: 888888
-minScoreIncrement: 1
+upgradeUntilScore: 500000
+minScoreIncrement: 10000
 custom_formats:
 - name: 2160p Remux
   score: 500000

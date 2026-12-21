@@ -17,8 +17,8 @@ tags:
 - x265
 upgradesAllowed: true
 minCustomFormatScore: 20000
-upgradeUntilScore: 888888
-minScoreIncrement: 1
+upgradeUntilScore: 300000
+minScoreIncrement: 10000
 custom_formats:
 - name: 1080p Bluray HEVC Tier 1
   score: 360000
